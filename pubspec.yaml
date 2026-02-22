@@ -1,0 +1,56 @@
+name: hala_build
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # ── State Management ────────────────────────────────────────────────────────
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.7
+
+  # ── Dependency Injection ────────────────────────────────────────────────────
+  get_it: ^7.7.0
+
+  # ── Error Handling ──────────────────────────────────────────────────────────
+  dartz: ^0.10.1
+
+  # ── Navigation ──────────────────────────────────────────────────────────────
+  go_router: ^14.3.0
+
+  # ── Network ─────────────────────────────────────────────────────────────────
+  dio: ^5.7.0
+
+  # ── Secure Storage ──────────────────────────────────────────────────────────
+  flutter_secure_storage: ^9.2.2
+
+  # ── Local Database ──────────────────────────────────────────────────────────
+  sqflite: ^2.3.3
+  sqflite_common_ffi: ^2.3.3
+
+  # ── Desktop Window Chrome ───────────────────────────────────────────────────
+  bitsdojo_window: ^0.1.6
+
+  # ── Preferences ─────────────────────────────────────────────────────────────
+  # R2 allows SharedPreferences for non-sensitive UI prefs (theme, panel widths)
+  shared_preferences: ^2.3.0
+
+  # ── Legacy (kept during migration) ─────────────────────────────────────────
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
